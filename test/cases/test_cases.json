@@ -1,0 +1,92 @@
+[
+    {
+        "name": "Single I",
+        "s": "I",
+        "output": 1,
+        "_comment": "🟢 Basic single numeral (minimum valid Roman numeral)"
+    },
+    {
+        "name": "Single V",
+        "s": "V",
+        "output": 5,
+        "_comment": "🟢 Basic five-value numeral"
+    },
+    {
+        "name": "Single X",
+        "s": "X",
+        "output": 10,
+        "_comment": "🟢 Basic ten-value numeral"
+    },
+    {
+        "name": "IV subtractive",
+        "s": "IV",
+        "output": 4,
+        "_comment": "🔄 Subtractive notation: I before V"
+    },
+    {
+        "name": "IX subtractive",
+        "s": "IX",
+        "output": 9,
+        "_comment": "🔄 Subtractive notation: I before X"
+    },
+    {
+        "name": "XL subtractive",
+        "s": "XL",
+        "output": 40,
+        "_comment": "🔄 Subtractive notation: X before L"
+    },
+    {
+        "name": "XC subtractive",
+        "s": "XC",
+        "output": 90,
+        "_comment": "🔄 Subtractive notation: X before C"
+    },
+    {
+        "name": "CD subtractive",
+        "s": "CD",
+        "output": 400,
+        "_comment": "🔄 Subtractive notation: C before D"
+    },
+    {
+        "name": "CM subtractive",
+        "s": "CM",
+        "output": 900,
+        "_comment": "🔄 Subtractive notation: C before M"
+    },
+    {
+        "name": "Simple addition",
+        "s": "III",
+        "output": 3,
+        "_comment": "🔢 Repetition of same numeral (no subtraction)"
+    },
+    {
+        "name": "Mixed small",
+        "s": "LVIII",
+        "output": 58,
+        "_comment": "🔢 Combination of addition values (L + V + III)"
+    },
+    {
+        "name": "Medium number",
+        "s": "MCMXCIV",
+        "output": 1994,
+        "_comment": "🧠 Complex mix of additive and subtractive patterns"
+    },
+    {
+        "name": "Another mixed",
+        "s": "XLII",
+        "output": 42,
+        "_comment": "🔢 Subtractive + additive combination"
+    },
+    {
+        "name": "Complex mixed",
+        "s": "MMXXIII",
+        "output": 2023,
+        "_comment": "🚀 Larger number using standard repetition rules"
+    },
+    {
+        "name": "Maximum standard Roman",
+        "s": "MMMCMXCIX",
+        "output": 3999,
+        "_comment": "🏁 Upper boundary of standard Roman numerals"
+    }
+]
