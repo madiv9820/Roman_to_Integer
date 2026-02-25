@@ -2,7 +2,7 @@ import unittest, json, os
 from timeout_decorator import timeout
 from source.cpp.solution import cppSolution
 
-class test_py_Solution(unittest.TestCase):
+class test_cpp_Solution(unittest.TestCase):
     
     def setUp(self):
         """
