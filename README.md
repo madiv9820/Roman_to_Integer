@@ -52,4 +52,12 @@ Explanation: 1000 + 900 + 90 + 4
 - Length of `s` is between 1 and 15
 - `s` contains only: `I, V, X, L, C, D, M`
 - The number will always be valid and between **1 and 3999**
+
+## Approaches 🧠
+| **Approach**                          | **Description**                                         | **How It Works**                                                                                                                                                            | **Notes**                                                                  |
+| --------------------------------- | --------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------- |
+| [**Direct Mapping with Lookahead**](https://github.com/madiv9820/Roman_to_Integer/tree/Approach_01-Linear) | Uses a dictionary to map symbols to integers        | Traverse the string from left to right. At each step, check if the next symbol is larger than the current → if yes, subtract current from next; else, add current value | Simple, concise, O(n) time, O(1) extra space                           |
+| [**Stack-Based Approach**](https://github.com/madiv9820/Roman_to_Integer/tree/Approach_02-Stack)          | Uses a helper function and a stack to handle values | Traverse the string, pushing values onto a stack. If the current symbol > top of stack, subtract the top from current and pop it; finally, sum remaining stack values   | More explicit, visually shows subtractive logic, O(n) time, O(n) space |
+
+
 ---
