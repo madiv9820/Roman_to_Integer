@@ -1,55 +1,34 @@
-# [🏛️ Roman Numerals → Integer](https://leetcode.com/problems/roman-to-integer/description/?envType=study-plan-v2&envId=top-interview-150)
+# Roman to Integer Converter 🏛️➡️🔢 - Stack Approach
 
-Roman numerals use **7 symbols** to represent numbers:
-| Symbol | Value        |
-| ------ | ------------ |
-| I      | 1️⃣          |
-| V      | 5️⃣          |
-| X      | 🔟           |
-| L      | 5️⃣0️⃣       |
-| C      | 1️⃣0️⃣0️⃣    |
-| D      | 5️⃣0️⃣0️⃣    |
-| M      | 1️⃣0️⃣0️⃣0️⃣ |
+This repository contains implementations of a **Roman numeral** to integer converter in **C**, **C++**, and **Python**, demonstrating a consistent **stack-based approach** across languages. It handles **both standard and subtractive notation** (like IV = 4, IX = 9, XL = 40, CM = 900).
 
-### ✍️ How Roman Numerals Work
+### Features ✨
+- ✅ Supports Roman numerals: `I, V, X, L, C, D, M`
+- ✅ Handles subtractive notation (smaller numeral before larger numeral)
+- ✅ Converts numerals in the range **1–3999**
+- ✅ Implemented in **C, C++, and Python** with clear, maintainable code
+- ✅ Stack-based approach ensures accurate and efficient traversal
+- 🧹 Memory cleanup handled properly in all languages
 
-Sometimes, a smaller number appears **before** a bigger one.
-When that happens, you **subtract** instead of add.
+### How It Works 🧩
 
-There are only **6 special cases**:
+1. Each Roman numeral character is mapped to its integer value.
+2. **A stack** is used to handle **subtractive notation**:
+    - If the current numeral is **larger than the top of the stack**, subtract the top from the current numeral.
+    - Otherwise, push the current numeral onto the stack.
+3. After traversing the string, sum the remaining stack values to get the final integer.
+4. Return the result.
 
-- I before V or X →
-    - `"IV"` = 4
-    - `"IX"` = 9
+### Complexity Analysis 📊
+- **Time Complexity: `O(n)`**
+    - Each Roman numeral character is **processed once**, and stack operations (`push`, `pop`) are **O(1)**.
+    - Traversal of the input string dominates the runtime.
+- **Space Complexity: `O(n)`**
+    - In the worst case (all numerals in ascending order), all `n` values may be stored in the stack.
+    - For typical Roman numerals, the stack is usually smaller, but `O(n)` is the safe upper bound.
 
-- X before L or C →
-    - `"XL"` = 40
-    - `"XC"` = 90
-
-- C before D or M →
-    - `"CD"` = 400
-    - `"CM"` = 900
-
-### 🎯 Your Task
-Given a Roman numeral string `s`, convert it into an integer.
-
-### 🧠 Examples
-- **Example 1** <br>
-Input: `"III"` <br>
-Output: `3`
-
-- **Example 2** <br>
-Input: `"LVIII"` <br>
-Output: `58` <br>
-Explanation: 50 + 5 + 3
-
-- **Example 3** <br>
-Input: `"MCMXCIV"` <br>
-Output: `1994` <br>
-Explanation: 1000 + 900 + 90 + 4
-
-### 📌 Constraints
-- Length of `s` is between 1 and 15
-- `s` contains only: `I, V, X, L, C, D, M`
-- The number will always be valid and between **1 and 3999**
+### Why Stack-Based Approach? 🏗️
+- Handles subtractive notation naturally without complex conditional logic.
+- Works consistently across multiple languages.
+- Easy to read, maintain, and adapt for other numeral systems.
 ---
