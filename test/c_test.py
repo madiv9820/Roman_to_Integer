@@ -2,7 +2,7 @@ import unittest, json, os
 from timeout_decorator import timeout
 from source.c.solution import cSolution
 
-class test_py_Solution(unittest.TestCase):
+class test_c_Solution(unittest.TestCase):
     
     def setUp(self):
         """
