@@ -1,55 +1,40 @@
-# [🏛️ Roman Numerals → Integer](https://leetcode.com/problems/roman-to-integer/description/?envType=study-plan-v2&envId=top-interview-150)
+# Roman to Integer Converter 🏛️➡️🔢 - Linear Approach
 
-Roman numerals use **7 symbols** to represent numbers:
-| Symbol | Value        |
-| ------ | ------------ |
-| I      | 1️⃣          |
-| V      | 5️⃣          |
-| X      | 🔟           |
-| L      | 5️⃣0️⃣       |
-| C      | 1️⃣0️⃣0️⃣    |
-| D      | 5️⃣0️⃣0️⃣    |
-| M      | 1️⃣0️⃣0️⃣0️⃣ |
+Ever wondered how ancient Romans would write 1994? 🤔
 
-### ✍️ How Roman Numerals Work
+Now you can decode their mysterious numerals with **modern code magic!** ✨
 
-Sometimes, a smaller number appears **before** a bigger one.
-When that happens, you **subtract** instead of add.
+This converts Roman numerals (like `MCMXCIV`) into integers using a s**mart, single-pass approach** — no magic wands, no heavy data structures, just pure logic. 💡
 
-There are only **6 special cases**:
+### How It Works 🔍
 
-- I before V or X →
-    - `"IV"` = 4
-    - `"IX"` = 9
+1. **Traverse the string left-to-right:**
+    
+    Each Roman numeral is read one at a time, keeping track of its value.
 
-- X before L or C →
-    - `"XL"` = 40
-    - `"XC"` = 90
+2. **Subtractive notation? No problem! 🏹**
+    - Romans loved to be tricky: IV = 4, IX = 9, XL = 40, etc.
+    - If the current numeral is smaller than the next, we subtract it from the total.
+    - Otherwise, we add it normally.
 
-- C before D or M →
-    - `"CD"` = 400
-    - `"CM"` = 900
+3. **No extra memory needed 🧠💾**
+    - Implemented without dictionaries, maps, or stacks — just simple if-else logic.
+    - Efficient, clean, and elegant — like a Roman aqueduct. 🏛️
 
-### 🎯 Your Task
-Given a Roman numeral string `s`, convert it into an integer.
+### Complexity Analysis 📊
+| **Version**                      | **Time Complexity** | **Space Complexity** | **Notes**                                                                 |
+| ---------------------------- | --------------- | ---------------- | --------------------------------------------------------------------- |
+| C (if-else)                  | O(n) ✅          | O(1) 🔹          | Each character value is determined by simple if-else, no extra memory |
+| Python / C++ (with dict/map) | O(n) ✅          | O(n) 🔹          | Dictionary lookup is O(1) on average, linear over n characters        |
 
-### 🧠 Examples
-- **Example 1** <br>
-Input: `"III"` <br>
-Output: `3`
+### Why This Approach Rocks 🤘
+- ✅ **Linear pass through the string**
+- ✅ Handles **additive AND subtractive rules**
+- ✅ **Map-free C implementation** → extremely fast, minimal memory
+- ✅ Recursive and stack versions possible, but not needed — simplicity rules
 
-- **Example 2** <br>
-Input: `"LVIII"` <br>
-Output: `58` <br>
-Explanation: 50 + 5 + 3
-
-- **Example 3** <br>
-Input: `"MCMXCIV"` <br>
-Output: `1994` <br>
-Explanation: 1000 + 900 + 90 + 4
-
-### 📌 Constraints
-- Length of `s` is between 1 and 15
-- `s` contains only: `I, V, X, L, C, D, M`
-- The number will always be valid and between **1 and 3999**
+### Fun Roman Trivia 🏺
+- Roman numerals were used in Europe until the late Middle Ages.
+- `MCMXCIV` = 1994, but back then, writing it with stones or scrolls took forever.
+- Today? One simple function, one millisecond, and you’re done. ⚡
 ---
